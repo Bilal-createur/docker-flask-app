@@ -1,0 +1,5 @@
+docker build -t bilal-flask-app .
+docker run -d -p 5000:5000 bilal-flask-app
+docker login
+docker tag bilal-flask-app bilal210/bilal-flask-app
+docker push bilal210/bilal-flask-app
